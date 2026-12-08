@@ -31,15 +31,15 @@
 		<dc:title id="title">As You Like It</dc:title>
 		<meta property="file-as" refines="#title">As You Like It</meta>
 		<dc:subject id="subject-1">Comedies</dc:subject>
-		<dc:subject id="subject-2">Fathers and daughters--Drama</dc:subject>
-		<dc:subject id="subject-3">Exiles--Drama</dc:subject>
-		<dc:subject id="subject-4">Pastoral drama</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh99005572</meta>
+		<dc:subject id="subject-2">Fathers and daughters--Drama</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008103602</meta>
+		<dc:subject id="subject-3">Exiles--Drama</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008103429</meta>
+		<dc:subject id="subject-4">Pastoral drama</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85098565</meta>
 		<meta property="schema:genre">Comedy</meta>
